@@ -6,6 +6,7 @@
   "scripts": {
     "build": "tsc",
     "demo": "tsc && node dist/demo.js",
+    "dev": "npx serve .",
     "type-check": "tsc --noEmit",
     "test:types": "tsc --noEmit src/type-tests.ts"
   },
